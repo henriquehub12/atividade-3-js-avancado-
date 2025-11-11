@@ -1,0 +1,13 @@
+:root{--accent:#2b6cb0;--bg:#f7fafc;--muted:#6b7280}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial,Helvetica,sans-serif;margin:0;background:var(--bg);color:#111}
+.header{display:flex;align-items:center;justify-content:space-between;padding:16px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,0.06)}
+.header nav a{margin-left:12px;text-decoration:none;color:var(--accent)}
+.app-root{max-width:960px;margin:28px auto;padding:18px;background:#fff;border-radius:8px;box-shadow:0 4px 20px rgba(0,0,0,0.03)}
+.form-row{margin-bottom:12px}
+label{display:block;margin-bottom:6px;font-weight:600}
+input,textarea,select{width:100%;padding:8px;border:1px solid #d1d5db;border-radius:6px}
+button{padding:10px 14px;border-radius:8px;border:none;background:var(--accent);color:#fff;cursor:pointer}
+.error{color:#b91c1c;font-size:0.9rem;margin-top:6px}
+.field-invalid{border-color:#b91c1c}
+.toast{position:fixed;right:16px;bottom:16px;background:#111;color:#fff;padding:10px 14px;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,0.2)}
